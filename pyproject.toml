@@ -1,0 +1,28 @@
+[project]
+name = "check-v1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "maivanvu1304",email = "maivanvu134@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.10,<4.0"
+dependencies = [
+    "haystack-ai (>=2.17.1,<3.0.0)",
+    "python-dotenv (>=1.1.1,<2.0.0)",
+    "sentence-transformers (>=5.1.0,<6.0.0)",
+    "qdrant-haystack (>=9.2.0,<10.0.0)",
+    "gradio (>=5.43.1,<6.0.0)",
+    "docling (>=2.46.0,<3.0.0)",
+    "nltk (>=3.9.1,<4.0.0)"
+]
+[tool.poetry.dependencies]
+
+
+[tool.poetry]
+packages = [{include = "check_v1", from = "src"}]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
